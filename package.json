@@ -1,0 +1,20 @@
+{
+  "name": "telegram-whatsapp-sender",
+  "version": "9.0.0",
+  "description": "Multi-Platform Sender - Telegram & WhatsApp",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "pm2": "pm2 start server.js --name multi-sender"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "whatsapp-web.js": "^1.23.0",
+    "telegram": "^2.22.1",
+    "node-telegram-bot-api": "^0.64.0",
+    "qrcode-terminal": "^0.12.0",
+    "fs": "^0.0.1-security",
+    "cors": "^2.8.5"
+  }
+}
